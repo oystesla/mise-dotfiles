@@ -6,9 +6,9 @@
                     {
                         "manipulators": [
                             {
-                                "description": "Change right_option to command+control+option.",
+                                "description": "Change right_command to command+control+option.",
                                 "from": {
-                                    "key_code": "right_option",
+                                    "key_code": "right_command",
                                     "modifiers": { "optional": ["any"] }
                                 },
                                 "to": [
