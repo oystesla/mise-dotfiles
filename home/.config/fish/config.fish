@@ -27,6 +27,7 @@ if status is-interactive
     abbr -a ipy ipython3
     abbr -a cl raicode --profile claude
     abbr -a oc raicode --profile opencode
+    abbr -a cx raicode --profile codex
     #abbr -a ecr-login aws ecr get-login-password --region eu-west-1 | sudo docker login --username AWS --password-stdin 460141579414.dkr.ecr.eu-west-1.amazonaws.com
 
     ## Path changes
